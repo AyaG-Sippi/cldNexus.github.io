@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz – Aurelius</title>
+<style>
+  @font-face { font-family: "Share Tech Mono"; src: url("fonts/ShareTechMono-Regular.ttf") format("truetype"); font-display: swap; }
+  :root { --bg:#05020a; --bg2:#0b0612; --text:#bff8ff; --dim:#6f8a93; --cyan:#00e5ff; --magenta:#ff2bd6; --gold:#ffd166; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 "Share Tech Mono", Consolas, monospace; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { color:var(--cyan); text-shadow:-2px 0 var(--cyan), 2px 0 #ff4d4d; font-size:clamp(1.25rem,7vw,1.8rem); overflow-wrap:anywhere; margin:0 0 4px; }
+  h2 { color:var(--gold); font-size:1.15rem; margin:32px 0 8px; }
+  .card { background:var(--bg2); border:1px solid var(--cyan); border-radius:10px; padding:20px; }
+  a { color:var(--cyan); }
+  p, li, td, th, code { margin:6px 0; overflow-wrap:anywhere; }
+  main, .card { min-width:0; }
+  .dim { color:var(--dim); }
+  table { width:100%; border-collapse:collapse; margin:8px 0; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid #1c1428; vertical-align:top; }
+  th { color:var(--magenta); font-weight:normal; }
+  @media (max-width:560px) {
+    table, tbody, tr, td { display:block; }
+    tr:first-child { display:none; }
+    tr { padding:8px 0; border-bottom:1px solid #1c1428; }
+    td { border:0; padding:2px 0; }
+    td:nth-of-type(1)::before { content:"Daten: "; color:var(--magenta); }
+    td:nth-of-type(2)::before { content:"Zweck: "; color:var(--magenta); }
+    td:nth-of-type(3)::before { content:"Dauer: "; color:var(--magenta); }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>Datenschutzerklärung</h1>
+<p class="dim">Discord-Bot „Aurelius“ · Stand: 15.11.2026 · <a href="#en">English summary below</a></p>
+
+<div class="card">
+<h2>1. Wer ist verantwortlich?</h2>
+<p>Betreiber des Bots ist cldNexus (cldNiick und cldNico), ein privates Hobbyprojekt für einen Discord-Server unter Freunden. Kontakt: per Direktnachricht an das Server-Team auf dem Discord-Server.</p>
+
+<h2>2. Was der Bot verarbeitet und speichert</h2>
+<table>
+<tr><th>Daten</th><th>Zweck</th><th>Dauer</th></tr>
+<tr><td>Discord-ID und XP (Anzahl gezählter Nachrichten, kein Text)</td><td>Level-System</td><td>Bis du <code>/meinedaten loeschen</code> nutzt oder den Server verlässt</td></tr>
+<tr><td>Discord-ID und Name deines Casino-Kontos</td><td>Anzeige von Kontostand und Rang (<code>/kontostand</code>)</td><td>Bis zur Löschung oder bis du den Server verlässt</td></tr>
+<tr><td>Verwarnungen: Discord-ID, Grund, Moderator, Zeitpunkt</td><td>Moderation</td><td>Bis zur Löschung auf Anfrage</td></tr>
+<tr><td>Umfragen: Discord-ID und gewählte Antwort</td><td>Auszählung</td><td>Solange die Umfrage existiert</td></tr>
+<tr><td>Tags (eigene Befehle): Discord-ID des Erstellers</td><td>Verwaltung durch das Team</td><td>Bis zur Löschung des Tags</td></tr>
+<tr><td>Protokolleinträge im Kanal #mod-log (Beitritt, Austritt, Moderationsaktionen, Tickets)</td><td>Moderation und Sicherheit</td><td>Wie Nachrichten auf dem Discord-Server, löschbar durch das Server-Team</td></tr>
+</table>
+<p><b>Nicht gespeichert:</b> der Inhalt deiner Nachrichten, Direktnachrichten, E-Mail-Adressen, Passwörter. Für das Level-System liest der Bot Nachrichten nicht, er zählt nur, dass eine geschrieben wurde. Ticket-Kanäle werden beim Schließen gelöscht, der Bot speichert deren Inhalt nicht.</p>
+<p>Aus dem Casino „Aurum Royal“ (reines Spielgeld, kein Echtgeld) liest der Bot nur Spielstände und Ranglisten. Er verändert dort nichts.</p>
+
+<h2>3. Wo liegen die Daten?</h2>
+<p>Auf dem Rechner bzw. Server des Betreibers (Textdateien). Es gibt keine Weitergabe an Dritte, keine Werbung, kein Tracking. Discord selbst verarbeitet deine Daten nach eigenen Bedingungen: <a href="https://discord.com/privacy">discord.com/privacy</a>.</p>
+
+<h2>4. Rechtsgrundlage</h2>
+<p>Betrieb einer Community und Schutz vor Missbrauch (Art. 6 Abs. 1 lit. f DSGVO). Die Verknüpfung mit dem Casino-Konto geschieht auf deinen Wunsch (Art. 6 Abs. 1 lit. a DSGVO).</p>
+
+<h2>5. Deine Rechte</h2>
+<ul>
+<li><code>/meinedaten anzeigen</code> zeigt, was gespeichert ist.</li>
+<li><code>/meinedaten loeschen</code> löscht deine XP und deine Casino-Verknüpfung sofort.</li>
+<li>Auskunft, Berichtigung, Löschung der übrigen Daten (z. B. Verwarnungen) und Widerspruch: Nachricht an das Server-Team. Du kannst dich außerdem bei einer Datenschutzaufsichtsbehörde beschweren.</li>
+</ul>
+
+<h2>6. Kinder</h2>
+<p>Der Bot richtet sich an Personen, die Discord nutzen dürfen (nach Discords Bedingungen mindestens 13 Jahre, in manchen Ländern mehr).</p>
+
+<h2>7. Änderungen</h2>
+<p>Ändert sich, was der Bot speichert, passen wir diese Erklärung an und nennen das Datum oben.</p>
+</div>
+
+<div class="card" id="en" style="margin-top:24px">
+<h2 style="margin-top:0">English summary</h2>
+<p>Aurelius is a small hobby Discord bot for a private friends' server. It stores your Discord ID with an XP counter (messages are only counted, never read or stored), an optional link to your Aurum Royal play-money casino account, moderation warnings, poll votes, and server-team tags. It does not store message content, DMs, emails or passwords, shares nothing with third parties and has no tracking. Use <code>/meinedaten anzeigen</code> to see your data and <code>/meinedaten loeschen</code> to delete your XP and casino link. Leaving the server also deletes them. For other requests, message the server team. Not legal advice.</p>
+</div>
+</main>
+</body>
+</html>
